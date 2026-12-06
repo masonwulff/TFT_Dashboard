@@ -4,7 +4,7 @@ A Teamfight Tactics stats dashboard built in **Inductive Automation Ignition 8.1
 A gateway script polls the Riot Games API, writes the results into Ignition tags, and a Vision window
 displays them the same way a plant HMI displays PLC data.
 
-![Dashboard](com.inductiveautomation.vision/windows/TFT_Dashboard/thumbnail.png)
+![Dashboard](docs/dashboard.png)
 
 ## Features
 
