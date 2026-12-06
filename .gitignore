@@ -1,0 +1,4 @@
+# Never commit Riot API keys or full gateway backups (they contain tag values)
+*.gwbk
+*.env
+secrets*

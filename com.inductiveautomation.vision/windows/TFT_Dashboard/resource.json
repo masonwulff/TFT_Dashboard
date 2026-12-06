@@ -1,0 +1,19 @@
+{
+  "scope": "C",
+  "version": 2,
+  "restricted": false,
+  "overridable": true,
+  "files": [
+    "window.bin",
+    "thumbnail.png"
+  ],
+  "attributes": {
+    "lastModification": {
+      "actor": "mwulff22",
+      "timestamp": "2026-12-06T07:26:38Z"
+    },
+    "xml-format-version": 1,
+    "open-on-start": true,
+    "lastModificationSignature": "fdfe014467f84285c615b924895620c4ee58557d8f5c0cb27fa0b00cf760149b"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "TFT",
+  "tagType": "Folder",
+  "tags": [
+    {"name": "ApiKey",       "tagType": "AtomicTag", "valueSource": "memory", "dataType": "String",   "value": ""},
+    {"name": "GameName",     "tagType": "AtomicTag", "valueSource": "memory", "dataType": "String",   "value": ""},
+    {"name": "TagLine",      "tagType": "AtomicTag", "valueSource": "memory", "dataType": "String",   "value": "NA1"},
+    {"name": "Puuid",        "tagType": "AtomicTag", "valueSource": "memory", "dataType": "String",   "value": ""},
+    {"name": "Tier",         "tagType": "AtomicTag", "valueSource": "memory", "dataType": "String",   "value": ""},
+    {"name": "Rank",         "tagType": "AtomicTag", "valueSource": "memory", "dataType": "String",   "value": ""},
+    {"name": "LP",           "tagType": "AtomicTag", "valueSource": "memory", "dataType": "Int4",     "value": 0,
+     "historyEnabled": true, "historyProvider": "History"},
+    {"name": "Score",        "tagType": "AtomicTag", "valueSource": "memory", "dataType": "Int4",     "value": 0,
+     "historyEnabled": true, "historyProvider": "History"},
+    {"name": "Wins",         "tagType": "AtomicTag", "valueSource": "memory", "dataType": "Int4",     "value": 0},
+    {"name": "Losses",       "tagType": "AtomicTag", "valueSource": "memory", "dataType": "Int4",     "value": 0},
+    {"name": "AvgPlacement", "tagType": "AtomicTag", "valueSource": "memory", "dataType": "Float8",   "value": 0.0},
+    {"name": "Top4Rate",     "tagType": "AtomicTag", "valueSource": "memory", "dataType": "Float8",   "value": 0.0},
+    {"name": "LossStreak",   "tagType": "AtomicTag", "valueSource": "memory", "dataType": "Int4",     "value": 0,
+     "alarms": [{"name": "Losing Streak", "mode": "AboveValue", "setpointA": 2.0, "priority": "Medium"}]},
+    {"name": "Matches",      "tagType": "AtomicTag", "valueSource": "memory", "dataType": "DataSet"},
+    {"name": "LPHistory",    "tagType": "AtomicTag", "valueSource": "memory", "dataType": "DataSet"},
+    {"name": "RefreshCmd",   "tagType": "AtomicTag", "valueSource": "memory", "dataType": "Boolean",  "value": false},
+    {"name": "LastError",    "tagType": "AtomicTag", "valueSource": "memory", "dataType": "String",   "value": ""},
+    {"name": "LastUpdate",   "tagType": "AtomicTag", "valueSource": "memory", "dataType": "DateTime"},
+    {"name": "HasError",     "tagType": "AtomicTag", "valueSource": "expr",   "dataType": "Boolean",
+     "expression": "len({[.]LastError}) > 0",
+     "alarms": [{"name": "Data Not Updating", "mode": "Equality", "setpointA": 1.0, "priority": "High"}]}
+  ]
+}
